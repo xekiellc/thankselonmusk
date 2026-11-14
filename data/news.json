@@ -1,8 +1,38 @@
 {
-  "lastUpdated": "2026-11-14T12:50:21.072Z",
-  "displayUpdated": "Nov 14, 2026, 12:50 PM UTC",
-  "totalArticles": 7,
+  "lastUpdated": "2026-11-14T21:53:09.750Z",
+  "displayUpdated": "Nov 14, 2026, 9:53 PM UTC",
+  "totalArticles": 10,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Can SpaceX catch its Starship?",
+      "summary": "The 15th spaceflight of SpaceX’s giant launch vehicle aims for something unprecedented: snatching both rocket stages from midair after a journey to orbit",
+      "url": "https://www.scientificamerican.com/article/can-spacex-catch-its-starship/",
+      "source": "Scientific American",
+      "publishedAt": "2026-11-13T18:45:00Z",
+      "date": "Nov 13, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX launch today: Elon Musk’s Starship Flight 15 double catch attempt - launch time, how to watch and why it matters",
+      "summary": "SpaceX launch: SpaceX is preparing for Starship Flight 15 on November 13, with Elon Musk’s company attempting to catch both the Super Heavy booster and Ship using mechanical arms at its Texas launch site for the first time. The test could move SpaceX closer t…",
+      "url": "https://economictimes.indiatimes.com/news/international/us/spacex-launch-today-elon-musks-starship-flight-15-double-catch-attempt-launch-time-how-to-watch-and-why-it-matters/articleshow/135811153.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-13T17:13:52Z",
+      "date": "Nov 13, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX's giant rocket may leave NASA in the dust",
+      "summary": "As it races to develop its new massive rocket, the space launch company is preparing to retire NASA's main ride to the International Space Station.",
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
+      "source": "NPR",
+      "publishedAt": "2026-11-13T10:00:00Z",
+      "date": "Nov 13, 2026"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
