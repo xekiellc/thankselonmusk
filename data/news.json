@@ -1,17 +1,37 @@
 {
-  "lastUpdated": "2026-11-15T13:17:25.307Z",
-  "displayUpdated": "Nov 15, 2026, 1:17 PM UTC",
-  "totalArticles": 6,
+  "lastUpdated": "2026-11-15T22:23:15.498Z",
+  "displayUpdated": "Nov 15, 2026, 10:23 PM UTC",
+  "totalArticles": 8,
   "articles": [
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX launches Starship in key test flight of massive rocket",
-      "summary": "The test flight is SpaceX's first attempt to ​catch both the Super Heavy booster and upper stage spacecraft of the rocket at its launch site in Starbase, Texas.",
-      "url": "https://www.cnbc.com/2026/11/13/spacex-launches-starship-in-key-test-flight-of-massive-rocket.html",
-      "source": "CNBC",
-      "publishedAt": "2026-11-13T23:29:40Z",
-      "date": "Nov 13, 2026"
+      "headline": "SpaceX's Starship aces first return to Texas",
+      "summary": "STARBASE, Texas, Nov 14 : SpaceX's Starship spacecraft on Saturday returned from its longest flight in orbit yet to the Texas launch tower it was launched from a day prior, demonstrating the first key recovery of the rocket system's centerpiece vessel in the …",
+      "url": "https://www.channelnewsasia.com/business/spacexs-starship-aces-first-return-texas-6552211",
+      "source": "CNA",
+      "publishedAt": "2026-11-14T21:42:38Z",
+      "date": "Nov 14, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Starship returns to landing pad from orbit, acing test for reusable rockets",
+      "summary": "STARBASE, Texas: SpaceX's Starship spacecraft on Saturday (Nov 14) returned from a 22-hour voyage in orbit and descended for the first time into the grasp of giant mechanical arms at the Texas tower it was launched from a day earlier, a catch that is essentia…",
+      "url": "https://www.channelnewsasia.com/world/spacex-starship-returns-landing-pad-orbit-acing-test-reusable-rockets-6552211",
+      "source": "CNA",
+      "publishedAt": "2026-11-14T21:42:00Z",
+      "date": "Nov 14, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX completes first-ever spaceship capture",
+      "summary": "The successful recovery of SpaceX's Starship marks a breakthrough in founder Elon Musk's goal of developing a fully reusable rocket system.",
+      "url": "https://www.dw.com/en/spacex-completes-first-ever-spaceship-capture/a-79950275",
+      "source": "DW (English)",
+      "publishedAt": "2026-11-14T21:35:00Z",
+      "date": "Nov 14, 2026"
     },
     {
       "venture": "x",
