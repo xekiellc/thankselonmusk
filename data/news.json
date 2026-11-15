@@ -1,8 +1,28 @@
 {
-  "lastUpdated": "2026-11-14T21:53:09.750Z",
-  "displayUpdated": "Nov 14, 2026, 9:53 PM UTC",
-  "totalArticles": 10,
+  "lastUpdated": "2026-11-15T02:19:05.828Z",
+  "displayUpdated": "Nov 15, 2026, 2:19 AM UTC",
+  "totalArticles": 9,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX launches milestone Starship flight to demonstrate full reusability of orbit-class rocket - CBS News",
+      "summary": "SpaceX launches milestone Starship flight to demonstrate full reusability of orbit-class rocketCBS News Live updates: SpaceX lifts off, aiming to make history in Starship’s 15th testCNN SpaceX's Starship soars into orbit after booster malfunction thwarts doub…",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186716665",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-11-14T00:52:27Z",
+      "date": "Nov 14, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX launches Starship in key test flight of massive rocket",
+      "summary": "The test flight is SpaceX's first attempt to ​catch both the Super Heavy booster and upper stage spacecraft of the rocket at its launch site in Starbase, Texas.",
+      "url": "https://www.cnbc.com/2026/11/13/spacex-launches-starship-in-key-test-flight-of-massive-rocket.html",
+      "source": "CNBC",
+      "publishedAt": "2026-11-13T23:29:40Z",
+      "date": "Nov 13, 2026"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
@@ -24,26 +44,6 @@
       "date": "Nov 13, 2026"
     },
     {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX's giant rocket may leave NASA in the dust",
-      "summary": "As it races to develop its new massive rocket, the space launch company is preparing to retire NASA's main ride to the International Space Station.",
-      "url": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
-      "source": "NPR",
-      "publishedAt": "2026-11-13T10:00:00Z",
-      "date": "Nov 13, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX is trying to solve a decades-old challenge: Making rockets fully reusable",
-      "summary": "SpaceX's Starship Flight 14 launches at Starbase in Texas on September 28, 2026 (RONALDO SCHEMIDT)\r\nElon Musk's SpaceX was poised Friday to carry out its latest test of the world's biggest and most powerful rocket, the Starship, with plans for a groundbreakin…",
-      "url": "https://tech.yahoo.com/science/articles/spacex-starship-test-attempt-first-035915093.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-11-13T04:34:02Z",
-      "date": "Nov 13, 2026"
-    },
-    {
       "venture": "x",
       "label": "X",
       "headline": "X Launches Native Video Clipping And Creator Monetization",
@@ -52,16 +52,6 @@
       "source": "Ubergizmo",
       "publishedAt": "2026-11-12T16:00:35Z",
       "date": "Nov 12, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX’s AI Satellite Plan Picks Pricey Solar Panels For 100GW Compute Megaplan That Elon Musk Believes Will Build A “Sentient Sun”",
-      "summary": "As part of its efforts to scale up the Starmind computing satellite constellation, SpaceX has entered into a new supply agreement with German firm SINGULUS TECHNOLOGIES. SpaceX plans to aggressively scale up its computing satellites capable of placing AI chip…",
-      "url": "https://wccftech.com/spacexs-ai-satellite-plan-picks-pricey-solar-panels-for-100gw-compute-megaplan-that-elon-musk-believes-will-build-a-sentient-sun/",
-      "source": "Wccftech",
-      "publishedAt": "2026-11-11T09:46:15Z",
-      "date": "Nov 11, 2026"
     },
     {
       "venture": "x",

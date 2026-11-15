@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-14",
-  "displayDate": "Saturday, November 14, 2026",
+  "date": "2026-11-15",
+  "displayDate": "Sunday, November 15, 2026",
   "items": [
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "Can SpaceX catch its Starship?",
-      "summary": "The 15th spaceflight of SpaceX’s giant launch vehicle aims for something unprecedented: snatching both rocket stages from midair after a journey to orbit",
-      "url": "https://www.scientificamerican.com/article/can-spacex-catch-its-starship/",
-      "source": "Scientific American",
-      "date": "Nov 13, 2026",
-      "publishedAt": "2026-11-13T18:45:00Z"
+      "headline": "SpaceX launches milestone Starship flight to demonstrate full reusability of orbit-class rocket - CBS News",
+      "summary": "SpaceX launches milestone Starship flight to demonstrate full reusability of orbit-class rocketCBS News Live updates: SpaceX lifts off, aiming to make history in Starship’s 15th testCNN SpaceX's Starship soars into orbit after booster malfunction thwarts doub…",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=186716665",
+      "source": "Slashdot.org",
+      "date": "Nov 14, 2026",
+      "publishedAt": "2026-11-14T00:52:27Z"
     },
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX launch today: Elon Musk’s Starship Flight 15 double catch attempt - launch time, how to watch and why it matters",
-      "summary": "SpaceX launch: SpaceX is preparing for Starship Flight 15 on November 13, with Elon Musk’s company attempting to catch both the Super Heavy booster and Ship using mechanical arms at its Texas launch site for the first time. The test could move SpaceX closer t…",
-      "url": "https://economictimes.indiatimes.com/news/international/us/spacex-launch-today-elon-musks-starship-flight-15-double-catch-attempt-launch-time-how-to-watch-and-why-it-matters/articleshow/135811153.cms",
-      "source": "The Times of India",
+      "headline": "SpaceX launches Starship in key test flight of massive rocket",
+      "summary": "The test flight is SpaceX's first attempt to ​catch both the Super Heavy booster and upper stage spacecraft of the rocket at its launch site in Starbase, Texas.",
+      "url": "https://www.cnbc.com/2026/11/13/spacex-launches-starship-in-key-test-flight-of-massive-rocket.html",
+      "source": "CNBC",
       "date": "Nov 13, 2026",
-      "publishedAt": "2026-11-13T17:13:52Z"
+      "publishedAt": "2026-11-13T23:29:40Z"
     },
     {
       "venture": "tesla",
@@ -73,5 +73,5 @@
       "publishedAt": "2026-11-01T13:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-14T21:53:09.751Z"
+  "generatedAt": "2026-11-15T02:19:05.829Z"
 }
