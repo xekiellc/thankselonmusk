@@ -1,36 +1,36 @@
 {
-  "lastUpdated": "2026-11-16T02:30:54.833Z",
-  "displayUpdated": "Nov 16, 2026, 2:30 AM UTC",
-  "totalArticles": 9,
+  "lastUpdated": "2026-11-16T14:31:07.173Z",
+  "displayUpdated": "Nov 16, 2026, 2:31 PM UTC",
+  "totalArticles": 10,
   "articles": [
     {
       "venture": "spacex",
       "label": "SpaceX",
+      "headline": "‘Almost magic’ as SpaceX craft caught mid-air: Why it matters",
+      "summary": "SpaceX's Starship successfully returned to its launchpad after orbiting in space.",
+      "url": "https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-11-15T14:12:09Z",
+      "date": "Nov 15, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "How SpaceX Succeeded With Reusable Starship adn More SpaceX Starship 42 Catch Photos",
+      "summary": "SpaceX’s core challenge has always been making orbital launch cheap, reliable, and routine through reusability—first with Falcon 9’s first stage, and now with fully reusable Starship. This has driven engine design, recovery systems, heat protection, regulator…",
+      "url": "https://www.nextbigfuture.com/2026/11/more-spacex-starship-42-catch-photos.html",
+      "source": "Next Big Future",
+      "publishedAt": "2026-11-15T07:33:50Z",
+      "date": "Nov 15, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
       "headline": "SpaceX pulls off first-ever spaceship 'catch'",
-      "summary": "Elon Musk's SpaceX pulled off the first-ever \"catch\" of a spaceship, a technical feat that shows the feasibility of fully reusable rockets and brings affordable spaceflight one step closer to reality.",
-      "url": "https://www.rte.ie/news/world/2026/1115/1599250-spacex-us-world/",
-      "source": "RTE",
-      "publishedAt": "2026-11-15T01:41:13Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX Makes History With Successful Rocket Catch in Texas",
-      "summary": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX’s vision of building fully reusable rockets.",
-      "url": "https://biztoc.com/x/e96be39c27b20cb1",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-11-15T00:45:35Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX successfully catches Starship rocket in huge milestone for the space industry",
-      "summary": "The historic first gets SpaceX closer to “rapid reusability” of rockets.",
-      "url": "https://biztoc.com/x/2eb90671131ba7f6",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-11-15T00:00:12Z",
+      "summary": "Elon Musk's SpaceX on Nov. 14 pulled off the first-ever \"catch\" of a spaceship, a technical feat showing the feasibility of fully reusable rockets that would bring affordable spaceflight one step closer to reality.",
+      "url": "https://www.hurriyetdailynews.com/spacex-pulls-off-first-ever-spaceship-catch-229400",
+      "source": "Hurriyet Daily News",
+      "publishedAt": "2026-11-15T06:32:00Z",
       "date": "Nov 15, 2026"
     },
     {
@@ -72,6 +72,16 @@
       "source": "Tom's Hardware UK",
       "publishedAt": "2026-11-01T13:30:00Z",
       "date": "Nov 1, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Verizon CEO: 4 to 6 Years, Up to $500B for SpaceX to Compete in Wireless",
+      "summary": "Elon Musk says two to three years. Verizon's CEO sees a longer, costlier road. Analysts weigh SpaceX's prospects against established wireless carriers. The post Verizon CEO: 4 to 6 Years, Up to $500B for SpaceX to Compete in Wireless appeared first on TechNew…",
+      "url": "https://www.technewsworld.com/story/verizon-ceo-4-to-6-years-up-to-500b-for-spacex-to-compete-in-wireless-180701.html",
+      "source": "Technewsworld.com",
+      "publishedAt": "2026-10-28T12:00:04Z",
+      "date": "Oct 28, 2026"
     },
     {
       "venture": "tesla",

@@ -5,22 +5,22 @@
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX pulls off first-ever spaceship 'catch'",
-      "summary": "Elon Musk's SpaceX pulled off the first-ever \"catch\" of a spaceship, a technical feat that shows the feasibility of fully reusable rockets and brings affordable spaceflight one step closer to reality.",
-      "url": "https://www.rte.ie/news/world/2026/1115/1599250-spacex-us-world/",
-      "source": "RTE",
+      "headline": "‘Almost magic’ as SpaceX craft caught mid-air: Why it matters",
+      "summary": "SpaceX's Starship successfully returned to its launchpad after orbiting in space.",
+      "url": "https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
+      "source": "Al Jazeera English",
       "date": "Nov 15, 2026",
-      "publishedAt": "2026-11-15T01:41:13Z"
+      "publishedAt": "2026-11-15T14:12:09Z"
     },
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX Makes History With Successful Rocket Catch in Texas",
-      "summary": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX’s vision of building fully reusable rockets.",
-      "url": "https://biztoc.com/x/e96be39c27b20cb1",
-      "source": "Biztoc.com",
+      "headline": "How SpaceX Succeeded With Reusable Starship adn More SpaceX Starship 42 Catch Photos",
+      "summary": "SpaceX’s core challenge has always been making orbital launch cheap, reliable, and routine through reusability—first with Falcon 9’s first stage, and now with fully reusable Starship. This has driven engine design, recovery systems, heat protection, regulator…",
+      "url": "https://www.nextbigfuture.com/2026/11/more-spacex-starship-42-catch-photos.html",
+      "source": "Next Big Future",
       "date": "Nov 15, 2026",
-      "publishedAt": "2026-11-15T00:45:35Z"
+      "publishedAt": "2026-11-15T07:33:50Z"
     },
     {
       "venture": "tesla",
@@ -73,5 +73,5 @@
       "publishedAt": "2026-11-01T13:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-16T02:30:54.834Z"
+  "generatedAt": "2026-11-16T14:31:07.174Z"
 }
