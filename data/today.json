@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-15",
-  "displayDate": "Sunday, November 15, 2026",
+  "date": "2026-11-16",
+  "displayDate": "Monday, November 16, 2026",
   "items": [
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX's Starship aces first return to Texas",
-      "summary": "STARBASE, Texas, Nov 14 : SpaceX's Starship spacecraft on Saturday returned from its longest flight in orbit yet to the Texas launch tower it was launched from a day prior, demonstrating the first key recovery of the rocket system's centerpiece vessel in the …",
-      "url": "https://www.channelnewsasia.com/business/spacexs-starship-aces-first-return-texas-6552211",
-      "source": "CNA",
-      "date": "Nov 14, 2026",
-      "publishedAt": "2026-11-14T21:42:38Z"
+      "headline": "SpaceX pulls off first-ever spaceship 'catch'",
+      "summary": "Elon Musk's SpaceX pulled off the first-ever \"catch\" of a spaceship, a technical feat that shows the feasibility of fully reusable rockets and brings affordable spaceflight one step closer to reality.",
+      "url": "https://www.rte.ie/news/world/2026/1115/1599250-spacex-us-world/",
+      "source": "RTE",
+      "date": "Nov 15, 2026",
+      "publishedAt": "2026-11-15T01:41:13Z"
     },
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX Starship returns to landing pad from orbit, acing test for reusable rockets",
-      "summary": "STARBASE, Texas: SpaceX's Starship spacecraft on Saturday (Nov 14) returned from a 22-hour voyage in orbit and descended for the first time into the grasp of giant mechanical arms at the Texas tower it was launched from a day earlier, a catch that is essentia…",
-      "url": "https://www.channelnewsasia.com/world/spacex-starship-returns-landing-pad-orbit-acing-test-reusable-rockets-6552211",
-      "source": "CNA",
-      "date": "Nov 14, 2026",
-      "publishedAt": "2026-11-14T21:42:00Z"
+      "headline": "SpaceX Makes History With Successful Rocket Catch in Texas",
+      "summary": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX’s vision of building fully reusable rockets.",
+      "url": "https://biztoc.com/x/e96be39c27b20cb1",
+      "source": "Biztoc.com",
+      "date": "Nov 15, 2026",
+      "publishedAt": "2026-11-15T00:45:35Z"
     },
     {
       "venture": "tesla",
@@ -73,5 +73,5 @@
       "publishedAt": "2026-11-01T13:30:00Z"
     }
   ],
-  "generatedAt": "2026-11-15T22:23:15.499Z"
+  "generatedAt": "2026-11-16T02:30:54.834Z"
 }
