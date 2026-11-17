@@ -1,8 +1,28 @@
 {
-  "lastUpdated": "2026-11-17T01:25:42.491Z",
-  "displayUpdated": "Nov 17, 2026, 1:25 AM UTC",
+  "lastUpdated": "2026-11-17T15:21:31.187Z",
+  "displayUpdated": "Nov 17, 2026, 3:21 PM UTC",
   "totalArticles": 12,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX makes history as Starship spacecraft caught by launch tower for first time",
+      "summary": "Elon Musk's SpaceX made history Saturday after its Starship spacecraft returned from orbit and was caught by giant mechanical arms at the company's Texas launch facility for the first time. The milestone came roughly 22 hours after Starship launched Friday fr…",
+      "url": "https://freerepublic.com/focus/f-news/4403180/posts",
+      "source": "Freerepublic.com",
+      "publishedAt": "2026-11-16T06:23:06Z",
+      "date": "Nov 16, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Catches Starship Returning from Orbit in Spectacular First",
+      "summary": "But catching the spacecraft brings SpaceX closer to a fully reusable system and makes the road to the Moon and Mars look a little less like science fiction.\nThe post SpaceX Catches Starship Returning from Orbit in Spectacular First appeared first on Watts Up …",
+      "url": "https://wattsupwiththat.com/2026/11/15/spacex-catches-starship-returning-from-orbit-in-spectacular-first/",
+      "source": "Wattsupwiththat.com",
+      "publishedAt": "2026-11-16T02:03:00Z",
+      "date": "Nov 16, 2026"
+    },
     {
       "venture": "starlink",
       "label": "Starlink",
@@ -26,16 +46,6 @@
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "(VIDEO) SpaceX Catches Starship With Chopsticks for First Time After 14 Orbits, but Heavy Booster Explodes",
-      "summary": "SpaceX successfully caught Starship's upper stage after a 22.5-hour orbital flight, marking a major reusability milestone despite losing the booster during an earlier catch attempt.",
-      "url": "https://www.ibtimes.com.au/spacex-catches-starship-upper-stage-orbit-1878608",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-11-15T14:33:54Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
       "headline": "‘Almost magic’ as SpaceX craft caught mid-air: Why it matters",
       "summary": "SpaceX's Starship successfully returned to its launchpad after orbiting in space.",
       "url": "https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
@@ -51,16 +61,6 @@
       "url": "https://www.nextbigfuture.com/2026/11/more-spacex-starship-42-catch-photos.html",
       "source": "Next Big Future",
       "publishedAt": "2026-11-15T07:33:50Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX pulls off first-ever spaceship 'catch'",
-      "summary": "Elon Musk's SpaceX on Nov. 14 pulled off the first-ever \"catch\" of a spaceship, a technical feat showing the feasibility of fully reusable rockets that would bring affordable spaceflight one step closer to reality.",
-      "url": "https://www.hurriyetdailynews.com/spacex-pulls-off-first-ever-spaceship-catch-229400",
-      "source": "Hurriyet Daily News",
-      "publishedAt": "2026-11-15T06:32:00Z",
       "date": "Nov 15, 2026"
     },
     {
