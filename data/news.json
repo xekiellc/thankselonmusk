@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-17T15:21:31.187Z",
-  "displayUpdated": "Nov 17, 2026, 3:21 PM UTC",
-  "totalArticles": 12,
+  "lastUpdated": "2026-11-18T00:21:42.320Z",
+  "displayUpdated": "Nov 18, 2026, 12:21 AM UTC",
+  "totalArticles": 8,
   "articles": [
     {
       "venture": "spacex",
@@ -11,16 +11,6 @@
       "url": "https://freerepublic.com/focus/f-news/4403180/posts",
       "source": "Freerepublic.com",
       "publishedAt": "2026-11-16T06:23:06Z",
-      "date": "Nov 16, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX Catches Starship Returning from Orbit in Spectacular First",
-      "summary": "But catching the spacecraft brings SpaceX closer to a fully reusable system and makes the road to the Moon and Mars look a little less like science fiction.\nThe post SpaceX Catches Starship Returning from Orbit in Spectacular First appeared first on Watts Up …",
-      "url": "https://wattsupwiththat.com/2026/11/15/spacex-catches-starship-returning-from-orbit-in-spectacular-first/",
-      "source": "Wattsupwiththat.com",
-      "publishedAt": "2026-11-16T02:03:00Z",
       "date": "Nov 16, 2026"
     },
     {
@@ -41,26 +31,6 @@
       "url": "https://www.breitbart.com/tech/2026/11/15/elon-musks-spacex-achieves-historic-first-by-catching-returning-starship-with-mechanical-arms/",
       "source": "Breitbart News",
       "publishedAt": "2026-11-15T15:11:48Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "‘Almost magic’ as SpaceX craft caught mid-air: Why it matters",
-      "summary": "SpaceX's Starship successfully returned to its launchpad after orbiting in space.",
-      "url": "https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-11-15T14:12:09Z",
-      "date": "Nov 15, 2026"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "How SpaceX Succeeded With Reusable Starship adn More SpaceX Starship 42 Catch Photos",
-      "summary": "SpaceX’s core challenge has always been making orbital launch cheap, reliable, and routine through reusability—first with Falcon 9’s first stage, and now with fully reusable Starship. This has driven engine design, recovery systems, heat protection, regulator…",
-      "url": "https://www.nextbigfuture.com/2026/11/more-spacex-starship-42-catch-photos.html",
-      "source": "Next Big Future",
-      "publishedAt": "2026-11-15T07:33:50Z",
       "date": "Nov 15, 2026"
     },
     {
@@ -112,16 +82,6 @@
       "source": "Crypto Briefing",
       "publishedAt": "2026-10-24T21:33:40Z",
       "date": "Oct 24, 2026"
-    },
-    {
-      "venture": "tesla",
-      "label": "Tesla",
-      "headline": "Tesla turned the fun meter up to 11 and aimed for liftoff",
-      "summary": "The quickest 0–60 mph run I’ve managed in a car was 2.9 seconds. Tesla reports 0.81 seconds for its Roadster demonstration. Under one second. I’m still trying to wrap my head around that. The new Roadster has the personality of…",
-      "url": "https://the-gadgeteer.com/2026/10/16/tesla-turned-the-fun-meter-up-to-11-and-aimed-for-liftoff/",
-      "source": "The Gadgeteer",
-      "publishedAt": "2026-10-16T17:20:02Z",
-      "date": "Oct 16, 2026"
     }
   ]
 }
