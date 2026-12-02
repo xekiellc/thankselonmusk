@@ -1,37 +1,57 @@
 {
-  "lastUpdated": "2026-11-19T15:03:03.898Z",
-  "displayUpdated": "Nov 19, 2026, 3:03 PM UTC",
-  "totalArticles": 5,
+  "lastUpdated": "2026-12-02T16:27:15.115Z",
+  "displayUpdated": "Dec 2, 2026, 4:27 PM UTC",
+  "totalArticles": 6,
   "articles": [
     {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX’s Biggest Starship Milestone Yet Wasn’t Reaching Orbit. It Was How It Came Back Home",
-      "summary": "Elon Musk said that he literally hugged part of the rocket after it touched town. (The other half exploded at sea.)",
-      "url": "https://biztoc.com/x/55cce451b36299dd",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-11-16T21:13:51Z",
-      "date": "Nov 16, 2026"
+      "venture": "x",
+      "label": "X",
+      "headline": "X is doubling down on short-form vertical video with a series of updates",
+      "summary": "Earlier this month, X launched a new feature that allows users to clip moments from their favorite videos, add their own takes, and hit post without leaving the platform.  In theory, that tool (inventively named “Clipping”) is a win-win for everyone involved.…",
+      "url": "https://www.tubefilter.com/2026/11/25/x-doubles-down-on-short-form-vertical-video/",
+      "source": "Tubefilter",
+      "publishedAt": "2026-11-26T00:28:13Z",
+      "date": "Nov 26, 2026"
     },
     {
       "venture": "starlink",
       "label": "Starlink",
-      "headline": "Samsung to produce SpaceX Starlink satellite chips at its Austin, Texas fab",
-      "summary": "Samsung's chip production for SpaceX in Texas enhances US semiconductor capabilities, diversifies supply chains, and boosts local tech growth.\nThe post Samsung to produce SpaceX Starlink satellite chips at its Austin, Texas fab appeared first on Crypto Briefi…",
-      "url": "https://cryptobriefing.com/samsung-spacex-starlink-chips-austin-texas/",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-11-15T22:09:34Z",
-      "date": "Nov 15, 2026"
+      "headline": "US regulators approve SpaceX plan to send a million data satellites to space",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
+      "source": "BBC News",
+      "publishedAt": "2026-11-26T00:07:51Z",
+      "date": "Nov 26, 2026"
     },
     {
       "venture": "x",
       "label": "X",
-      "headline": "X Launches Native Video Clipping And Creator Monetization",
-      "summary": "The social media platform X, formerly known as Twitter, has officially introduced a native clipping tool. This new feature enables creators and users to effortlessly extract, comment on, and publish short video segments directly within the platform. Designed …",
-      "url": "https://www.ubergizmo.com/2026/11/x-launches-native-video-clipping-and-creator-monetization/",
-      "source": "Ubergizmo",
-      "publishedAt": "2026-11-12T16:00:35Z",
-      "date": "Nov 12, 2026"
+      "headline": "X’s latest update for creators focuses on vertical video | TechCrunch",
+      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
+      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-25T17:29:30Z",
+      "date": "Nov 25, 2026"
+    },
+    {
+      "venture": "tesla",
+      "label": "Tesla",
+      "headline": "Elon Musk Is Building the Future We Saw in the Movies. So Who’s Imagining the Technology of Tomorrow?",
+      "summary": "A new generation of entrepreneurs is emerging, armed with tools that previous generations could only dream of.",
+      "url": "https://www.entrepreneur.com/business-news/tech/elon-musk-is-building-the-future-we-saw-in-the-movies-so-whos-imagining-the-technology-of-tomorrow",
+      "source": "Entrepreneur",
+      "publishedAt": "2026-11-25T16:30:00Z",
+      "date": "Nov 25, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Voyager 1, SpaceX Starship and BepiColombo mark major space milestones",
+      "summary": "Three major milestones showcase the next era of space exploration",
+      "url": "https://www.scientificamerican.com/podcast/episode/voyager-1-spacex-starship-and-bepicolombo-mark-major-space-milestones/",
+      "source": "Scientific American",
+      "publishedAt": "2026-11-23T11:00:00Z",
+      "date": "Nov 23, 2026"
     },
     {
       "venture": "neura",
@@ -42,16 +62,6 @@
       "source": "Tom's Hardware UK",
       "publishedAt": "2026-11-01T13:30:00Z",
       "date": "Nov 1, 2026"
-    },
-    {
-      "venture": "tesla",
-      "label": "Tesla",
-      "headline": "Tesla unveils Optimus Academy to let humanoid robots teach themselves",
-      "summary": "Tesla's Optimus Academy could revolutionize AI training, potentially accelerating humanoid robot development and deployment across industries.\nThe post Tesla unveils Optimus Academy to let humanoid robots teach themselves appeared first on Crypto Briefing.",
-      "url": "https://cryptobriefing.com/tesla-optimus-academy-self-teaching-robots/",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-10-24T21:33:40Z",
-      "date": "Oct 24, 2026"
     }
   ]
 }
