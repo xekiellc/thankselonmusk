@@ -1,6 +1,57 @@
 {
   "date": "2026-12-03",
   "displayDate": "Thursday, December 3, 2026",
-  "items": [],
-  "generatedAt": "2026-12-03T06:30:48.714Z"
+  "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Voyager 1, SpaceX Starship and BepiColombo mark major space milestones",
+      "summary": "Three major milestones showcase the next era of space exploration",
+      "url": "https://www.scientificamerican.com/podcast/episode/voyager-1-spacex-starship-and-bepicolombo-mark-major-space-milestones/",
+      "source": "Scientific American",
+      "date": "Nov 23, 2026",
+      "publishedAt": "2026-11-23T11:00:00Z"
+    },
+    {
+      "venture": "tesla",
+      "label": "Tesla",
+      "headline": "Elon Musk Is Building the Future We Saw in the Movies. So Who’s Imagining the Technology of Tomorrow?",
+      "summary": "A new generation of entrepreneurs is emerging, armed with tools that previous generations could only dream of.",
+      "url": "https://www.entrepreneur.com/business-news/tech/elon-musk-is-building-the-future-we-saw-in-the-movies-so-whos-imagining-the-technology-of-tomorrow",
+      "source": "Entrepreneur",
+      "date": "Nov 25, 2026",
+      "publishedAt": "2026-11-25T16:30:00Z"
+    },
+    {
+      "venture": "starlink",
+      "label": "Starlink",
+      "headline": "US regulators approve SpaceX plan to send a million data satellites to space",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
+      "source": "BBC News",
+      "date": "Nov 26, 2026",
+      "publishedAt": "2026-11-26T00:07:51Z"
+    },
+    {
+      "venture": "x",
+      "label": "X",
+      "headline": "X is doubling down on short-form vertical video with a series of updates",
+      "summary": "Earlier this month, X launched a new feature that allows users to clip moments from their favorite videos, add their own takes, and hit post without leaving the platform.  In theory, that tool (inventively named “Clipping”) is a win-win for everyone involved.…",
+      "url": "https://www.tubefilter.com/2026/11/25/x-doubles-down-on-short-form-vertical-video/",
+      "source": "Tubefilter",
+      "date": "Nov 26, 2026",
+      "publishedAt": "2026-11-26T00:28:13Z"
+    },
+    {
+      "venture": "x",
+      "label": "X",
+      "headline": "X’s latest update for creators focuses on vertical video | TechCrunch",
+      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
+      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
+      "source": "TechCrunch",
+      "date": "Nov 25, 2026",
+      "publishedAt": "2026-11-25T17:29:30Z"
+    }
+  ],
+  "generatedAt": "2026-12-03T12:30:51.029Z"
 }
