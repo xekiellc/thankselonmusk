@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T06:30:50.385Z",
-  "displayUpdated": "Dec 8, 2026, 6:30 AM UTC",
-  "totalArticles": 3,
+  "lastUpdated": "2026-12-08T12:30:51.382Z",
+  "displayUpdated": "Dec 8, 2026, 12:30 PM UTC",
+  "totalArticles": 4,
   "articles": [
     {
       "venture": "x",
@@ -32,6 +32,16 @@
       "source": "Entrepreneur",
       "publishedAt": "2026-11-25T16:30:00Z",
       "date": "Nov 25, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Voyager 1, SpaceX Starship and BepiColombo mark major space milestones",
+      "summary": "Three major milestones showcase the next era of space exploration",
+      "url": "https://www.scientificamerican.com/podcast/episode/voyager-1-spacex-starship-and-bepicolombo-mark-major-space-milestones/",
+      "source": "Scientific American",
+      "publishedAt": "2026-11-23T11:00:00Z",
+      "date": "Nov 23, 2026"
     }
   ]
 }
