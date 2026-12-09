@@ -1,6 +1,47 @@
 {
   "date": "2026-12-09",
   "displayDate": "Wednesday, December 9, 2026",
-  "items": [],
-  "generatedAt": "2026-12-09T06:30:49.687Z"
+  "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "Voyager 1, SpaceX Starship and BepiColombo mark major space milestones",
+      "summary": "Three major milestones showcase the next era of space exploration",
+      "url": "https://www.scientificamerican.com/podcast/episode/voyager-1-spacex-starship-and-bepicolombo-mark-major-space-milestones/",
+      "source": "Scientific American",
+      "date": "Nov 23, 2026",
+      "publishedAt": "2026-11-23T11:00:00Z"
+    },
+    {
+      "venture": "starlink",
+      "label": "Starlink",
+      "headline": "Europe's Eutelsat deploys new OneWeb satellites in expansion effort",
+      "summary": "WASHINGTON, Dec 7 : Satellite operator Eutelsat sent the first batch of 32 new satellites into orbit aboard a SpaceX rocket on Monday, kicking off a deployment campaign to expand its OneWeb internet constellation and boost Europe's competitive footing against…",
+      "url": "https://www.channelnewsasia.com/business/europes-eutelsat-deploys-new-oneweb-satellites-in-expansion-effort-6618181",
+      "source": "CNA",
+      "date": "Dec 7, 2026",
+      "publishedAt": "2026-12-07T16:04:12Z"
+    },
+    {
+      "venture": "x",
+      "label": "X",
+      "headline": "X is doubling down on short-form vertical video with a series of updates",
+      "summary": "Earlier this month, X launched a new feature that allows users to clip moments from their favorite videos, add their own takes, and hit post without leaving the platform.  In theory, that tool (inventively named “Clipping”) is a win-win for everyone involved.…",
+      "url": "https://www.tubefilter.com/2026/11/25/x-doubles-down-on-short-form-vertical-video/",
+      "source": "Tubefilter",
+      "date": "Nov 26, 2026",
+      "publishedAt": "2026-11-26T00:28:13Z"
+    },
+    {
+      "venture": "x",
+      "label": "X",
+      "headline": "X’s latest update for creators focuses on vertical video | TechCrunch",
+      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
+      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
+      "source": "TechCrunch",
+      "date": "Nov 25, 2026",
+      "publishedAt": "2026-11-25T17:29:30Z"
+    }
+  ],
+  "generatedAt": "2026-12-09T12:30:51.434Z"
 }
