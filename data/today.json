@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "displayDate": "Monday, December 14, 2026",
+  "date": "2026-12-15",
+  "displayDate": "Tuesday, December 15, 2026",
   "items": [
     {
       "venture": "spacex",
@@ -33,6 +33,16 @@
       "publishedAt": "2026-12-08T21:07:06Z"
     },
     {
+      "venture": "xai",
+      "label": "xAI",
+      "headline": "Grok Build 1.0.92 targets headless agent reliability and remote workflows",
+      "summary": "Grok Build 1.0.92 enhances automation reliability, potentially transforming AI agents into robust, independent infrastructure components.\nThe post Grok Build 1.0.92 targets headless agent reliability and remote workflows appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/grok-build-1092-headless-agent-update/",
+      "source": "Crypto Briefing",
+      "date": "Nov 27, 2026",
+      "publishedAt": "2026-11-27T19:04:04Z"
+    },
+    {
       "venture": "starlink",
       "label": "Starlink",
       "headline": "Europe's Eutelsat deploys new OneWeb satellites in expansion effort",
@@ -63,5 +73,5 @@
       "publishedAt": "2026-11-25T17:29:30Z"
     }
   ],
-  "generatedAt": "2026-12-14T12:30:51.213Z"
+  "generatedAt": "2026-12-15T12:30:50.090Z"
 }
