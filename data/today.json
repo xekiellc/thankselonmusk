@@ -1,7 +1,17 @@
 {
-  "date": "2026-12-18",
-  "displayDate": "Friday, December 18, 2026",
+  "date": "2026-12-19",
+  "displayDate": "Saturday, December 19, 2026",
   "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
+      "summary": "The first Starship booster to reach Florida was hauled to the launch pad for a fueling test in a major milestone for Elon Musk's rocket company.",
+      "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
+      "source": "CBS News",
+      "date": "Dec 17, 2026",
+      "publishedAt": "2026-12-17T18:22:20Z"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
@@ -11,16 +21,6 @@
       "source": "Livemint",
       "date": "Nov 30, 2026",
       "publishedAt": "2026-11-30T03:35:10Z"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "India's Astrobase raises $75M to build SpaceX-style reusable rockets | TechCrunch",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "source": "TechCrunch",
-      "date": "Nov 30, 2026",
-      "publishedAt": "2026-11-30T00:02:01Z"
     },
     {
       "venture": "tesla",
@@ -73,5 +73,5 @@
       "publishedAt": "2026-11-25T17:29:30Z"
     }
   ],
-  "generatedAt": "2026-12-18T06:30:50.552Z"
+  "generatedAt": "2026-12-19T06:30:50.501Z"
 }
