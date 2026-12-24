@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-23",
-  "displayDate": "Wednesday, December 23, 2026",
+  "date": "2026-12-24",
+  "displayDate": "Thursday, December 24, 2026",
   "items": [
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
-      "summary": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
-      "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
-      "source": "Universe Today",
-      "date": "Dec 21, 2026",
-      "publishedAt": "2026-12-21T22:31:40Z"
+      "headline": "SpaceX Makes History With First Complete Recovery of an Orbital Rocket",
+      "summary": "Elon Musk's company recovered both stages of Starship’s Flight 16 with precision flights back to its launch tower.\nAfter 15 tries over more than three and a half years, SpaceX has unlocked a long-awaited achievement for its Starship rocket: recovering both st…",
+      "url": "https://me.pcmag.com/en/topic-2/38895/spacex-makes-history-with-first-complete-recovery-of-an-orbital-rocket",
+      "source": "PCMag.com",
+      "date": "Dec 23, 2026",
+      "publishedAt": "2026-12-23T04:57:30Z"
     },
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX Starship's Double Catch Could Change Rocket Launches",
-      "summary": "Elon Musk's SpaceX wants to catch both Starship rocket stages with one launch tower. Flight 16 could mark a major reusability milestone.",
-      "url": "https://biztoc.com/x/93bd862460a27c67",
-      "source": "Biztoc.com",
-      "date": "Dec 21, 2026",
-      "publishedAt": "2026-12-21T17:56:24Z"
+      "headline": "SpaceX completes first successful Starship rocket and booster recovery",
+      "summary": "The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch to orbit",
+      "url": "https://www.business-standard.com/world-news/spacex-completes-first-successful-starship-rocket-and-booster-recovery-126122300143_1.html",
+      "source": "Business Standard",
+      "date": "Dec 23, 2026",
+      "publishedAt": "2026-12-23T04:18:24Z"
     },
     {
       "venture": "tesla",
@@ -73,5 +73,5 @@
       "publishedAt": "2026-11-25T17:29:30Z"
     }
   ],
-  "generatedAt": "2026-12-23T23:30:49.978Z"
+  "generatedAt": "2026-12-24T06:30:51.221Z"
 }
