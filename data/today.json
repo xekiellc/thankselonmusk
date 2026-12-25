@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-24",
-  "displayDate": "Thursday, December 24, 2026",
+  "date": "2026-12-25",
+  "displayDate": "Friday, December 25, 2026",
   "items": [
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX Makes History With First Complete Recovery of an Orbital Rocket",
-      "summary": "Elon Musk's company recovered both stages of Starship’s Flight 16 with precision flights back to its launch tower.\nAfter 15 tries over more than three and a half years, SpaceX has unlocked a long-awaited achievement for its Starship rocket: recovering both st…",
-      "url": "https://me.pcmag.com/en/topic-2/38895/spacex-makes-history-with-first-complete-recovery-of-an-orbital-rocket",
-      "source": "PCMag.com",
+      "headline": "Elon Musk's SpaceX Catches Both Starship and Booster for First Time Ever After Test Flight",
+      "summary": "Elon Musk's SpaceX caught the upper stage of its Starship rocket on Tuesday, marking the first time the company has recovered both the ship and its booster from the same test flight.\nThe post Elon Musk’s SpaceX Catches Both Starship and Booster for First Time…",
+      "url": "https://www.breitbart.com/tech/2026/12/23/elon-musks-spacex-catches-both-starship-and-booster-for-first-time-ever-after-test-flight/",
+      "source": "Breitbart News",
       "date": "Dec 23, 2026",
-      "publishedAt": "2026-12-23T04:57:30Z"
+      "publishedAt": "2026-12-23T15:41:02Z"
     },
     {
       "venture": "spacex",
       "label": "SpaceX",
-      "headline": "SpaceX completes first successful Starship rocket and booster recovery",
-      "summary": "The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch to orbit",
-      "url": "https://www.business-standard.com/world-news/spacex-completes-first-successful-starship-rocket-and-booster-recovery-126122300143_1.html",
-      "source": "Business Standard",
+      "headline": "SpaceX Just Hit a Major Milestone. Its Shares Are Recovering",
+      "summary": "SpaceX on Tuesday managed to fully recover an orbital rocket after the successful landing of its Starship in Texas, a key milestone for the company as it strives to reduce the cost of space launches.\nStarship returned to Earth after a 22-hour orbital flight a…",
+      "url": "https://biztoc.com/x/f487aa1aa7a8e864",
+      "source": "Biztoc.com",
       "date": "Dec 23, 2026",
-      "publishedAt": "2026-12-23T04:18:24Z"
+      "publishedAt": "2026-12-23T14:16:56Z"
     },
     {
       "venture": "tesla",
@@ -31,47 +31,7 @@
       "source": "Electrek",
       "date": "Dec 8, 2026",
       "publishedAt": "2026-12-08T21:07:06Z"
-    },
-    {
-      "venture": "xai",
-      "label": "xAI",
-      "headline": "Grok Build 1.0.92 targets headless agent reliability and remote workflows",
-      "summary": "Grok Build 1.0.92 enhances automation reliability, potentially transforming AI agents into robust, independent infrastructure components.\nThe post Grok Build 1.0.92 targets headless agent reliability and remote workflows appeared first on Crypto Briefing.",
-      "url": "https://cryptobriefing.com/grok-build-1092-headless-agent-update/",
-      "source": "Crypto Briefing",
-      "date": "Nov 27, 2026",
-      "publishedAt": "2026-11-27T19:04:04Z"
-    },
-    {
-      "venture": "starlink",
-      "label": "Starlink",
-      "headline": "Europe's Eutelsat deploys new OneWeb satellites in expansion effort",
-      "summary": "WASHINGTON, Dec 7 : Satellite operator Eutelsat sent the first batch of 32 new satellites into orbit aboard a SpaceX rocket on Monday, kicking off a deployment campaign to expand its OneWeb internet constellation and boost Europe's competitive footing against…",
-      "url": "https://www.channelnewsasia.com/business/europes-eutelsat-deploys-new-oneweb-satellites-in-expansion-effort-6618181",
-      "source": "CNA",
-      "date": "Dec 7, 2026",
-      "publishedAt": "2026-12-07T16:04:12Z"
-    },
-    {
-      "venture": "x",
-      "label": "X",
-      "headline": "X is doubling down on short-form vertical video with a series of updates",
-      "summary": "Earlier this month, X launched a new feature that allows users to clip moments from their favorite videos, add their own takes, and hit post without leaving the platform.  In theory, that tool (inventively named “Clipping”) is a win-win for everyone involved.…",
-      "url": "https://www.tubefilter.com/2026/11/25/x-doubles-down-on-short-form-vertical-video/",
-      "source": "Tubefilter",
-      "date": "Nov 26, 2026",
-      "publishedAt": "2026-11-26T00:28:13Z"
-    },
-    {
-      "venture": "x",
-      "label": "X",
-      "headline": "X’s latest update for creators focuses on vertical video | TechCrunch",
-      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "source": "TechCrunch",
-      "date": "Nov 25, 2026",
-      "publishedAt": "2026-11-25T17:29:30Z"
     }
   ],
-  "generatedAt": "2026-12-24T06:30:51.221Z"
+  "generatedAt": "2026-12-25T06:30:53.175Z"
 }
