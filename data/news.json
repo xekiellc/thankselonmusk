@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T12:30:51.058Z",
-  "displayUpdated": "Dec 25, 2026, 12:30 PM UTC",
-  "totalArticles": 6,
+  "lastUpdated": "2026-12-26T12:30:51.088Z",
+  "displayUpdated": "Dec 26, 2026, 12:30 PM UTC",
+  "totalArticles": 7,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Successfully Catches Booster After Starship Rocket Launch",
+      "summary": "SpaceX has managed to catch the Super Heavy booster after launching its Starship rocket, demonstrating further progress in reusable launch technology. \nRead the full article here\nTop Stories This Week\n<ul>\n<li>SpaceX Successfully Catches Booster After Starshi…",
+      "url": "https://www.ponoko.com/blog/ponoko/spacex-successfully-catches-booster-after-starship-rocket-launch/",
+      "source": "Ponoko.com",
+      "publishedAt": "2026-12-24T13:27:37Z",
+      "date": "Dec 24, 2026"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",

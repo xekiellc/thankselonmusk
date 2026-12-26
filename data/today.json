@@ -1,7 +1,17 @@
 {
-  "date": "2026-12-25",
-  "displayDate": "Friday, December 25, 2026",
+  "date": "2026-12-26",
+  "displayDate": "Saturday, December 26, 2026",
   "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Successfully Catches Booster After Starship Rocket Launch",
+      "summary": "SpaceX has managed to catch the Super Heavy booster after launching its Starship rocket, demonstrating further progress in reusable launch technology. \nRead the full article here\nTop Stories This Week\n<ul>\n<li>SpaceX Successfully Catches Booster After Starshi…",
+      "url": "https://www.ponoko.com/blog/ponoko/spacex-successfully-catches-booster-after-starship-rocket-launch/",
+      "source": "Ponoko.com",
+      "date": "Dec 24, 2026",
+      "publishedAt": "2026-12-24T13:27:37Z"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
@@ -11,16 +21,6 @@
       "source": "Breitbart News",
       "date": "Dec 23, 2026",
       "publishedAt": "2026-12-23T15:41:02Z"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "SpaceX Just Hit a Major Milestone. Its Shares Are Recovering",
-      "summary": "SpaceX on Tuesday managed to fully recover an orbital rocket after the successful landing of its Starship in Texas, a key milestone for the company as it strives to reduce the cost of space launches.\nStarship returned to Earth after a 22-hour orbital flight a…",
-      "url": "https://biztoc.com/x/f487aa1aa7a8e864",
-      "source": "Biztoc.com",
-      "date": "Dec 23, 2026",
-      "publishedAt": "2026-12-23T14:16:56Z"
     },
     {
       "venture": "tesla",
@@ -33,5 +33,5 @@
       "publishedAt": "2026-12-08T21:07:06Z"
     }
   ],
-  "generatedAt": "2026-12-25T12:30:51.058Z"
+  "generatedAt": "2026-12-26T12:30:51.088Z"
 }
