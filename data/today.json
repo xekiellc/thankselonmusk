@@ -5,22 +5,22 @@
     {
       "venture": "spacex",
       "label": "SpaceX",
+      "headline": "Elon Musk Said Humans Would Be on Mars by 2026 — SpaceX Is Ending the Year With a Very Different Milestone -…",
+      "summary": "Musk’s 2026 Mars prediction fades as SpaceX pivots to the Moon and achieves its first full Starship recovery, catching both rocket stages.",
+      "url": "https://biztoc.com/x/1e212d8f5a21ff44",
+      "source": "Biztoc.com",
+      "date": "Dec 30, 2026",
+      "publishedAt": "2026-12-30T12:26:52Z"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
       "headline": "From AI agents that slipped past safeguards and machines tackling century-old mathematical puzzles to a $6.3 billion crypto heist and Apple's first foldable iPhone: 10 technology stories that made 2026 a year of extraordinary breakthroughs and uncomfortable questions",
       "summary": "Technology in 2026 spotlighted AI security, math research, infrastructure demands and military-use disputes. NASA's Artemis II crew travelled farther from Earth, while SpaceX recovered both stages in a Starship test. Apple unveiled a folding iPhone; regulator…",
       "url": "https://timesofindia.indiatimes.com/technology/aiq/from-ai-agents-that-slipped-past-safeguards-and-machines-tackling-century-old-mathematical-puzzles-to-a-6-3-billion-crypto-heist-and-apples-first-foldable-iphone-10-technology-stories-that-made-2026-a-year-of-extraordinary-breakthroughs-and-uncomfortable-questions/articleshow/137149660.cms",
       "source": "The Times of India",
       "date": "Dec 29, 2026",
       "publishedAt": "2026-12-29T18:28:29Z"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "What’s next in space for 2027",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachbal…",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Technology Review",
-      "date": "Dec 28, 2026",
-      "publishedAt": "2026-12-28T10:00:00Z"
     },
     {
       "venture": "tesla",
@@ -33,5 +33,5 @@
       "publishedAt": "2026-12-08T21:07:06Z"
     }
   ],
-  "generatedAt": "2026-12-31T06:30:50.945Z"
+  "generatedAt": "2026-12-31T12:30:50.054Z"
 }
