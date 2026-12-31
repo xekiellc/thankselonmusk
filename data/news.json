@@ -1,8 +1,28 @@
 {
-  "lastUpdated": "2026-12-30T06:30:50.004Z",
-  "displayUpdated": "Dec 30, 2026, 6:30 AM UTC",
-  "totalArticles": 7,
+  "lastUpdated": "2026-12-31T06:30:50.945Z",
+  "displayUpdated": "Dec 31, 2026, 6:30 AM UTC",
+  "totalArticles": 9,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "From AI agents that slipped past safeguards and machines tackling century-old mathematical puzzles to a $6.3 billion crypto heist and Apple's first foldable iPhone: 10 technology stories that made 2026 a year of extraordinary breakthroughs and uncomfortable questions",
+      "summary": "Technology in 2026 spotlighted AI security, math research, infrastructure demands and military-use disputes. NASA's Artemis II crew travelled farther from Earth, while SpaceX recovered both stages in a Starship test. Apple unveiled a folding iPhone; regulator…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/from-ai-agents-that-slipped-past-safeguards-and-machines-tackling-century-old-mathematical-puzzles-to-a-6-3-billion-crypto-heist-and-apples-first-foldable-iphone-10-technology-stories-that-made-2026-a-year-of-extraordinary-breakthroughs-and-uncomfortable-questions/articleshow/137149660.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-29T18:28:29Z",
+      "date": "Dec 29, 2026"
+    },
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachbal…",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-28T10:00:00Z",
+      "date": "Dec 28, 2026"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
