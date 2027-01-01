@@ -1,7 +1,17 @@
 {
-  "date": "2026-12-31",
-  "displayDate": "Thursday, December 31, 2026",
+  "date": "2027-01-01",
+  "displayDate": "Friday, January 1, 2027",
   "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Stock Holds Near $154 as 4 Million More Children Get Free Shares and AI Now Outsells Its Rockets",
+      "summary": "SpaceX is giving two shares to millions of children with Trump Accounts as its AI business expands, Starlink generates strong profits and Starship achieves full recovery.",
+      "url": "https://www.ibtimes.com.au/spacex-free-stock-children-ai-revenue-starship-recovery-1882421",
+      "source": "Ibtimes.com.au",
+      "date": "Dec 30, 2026",
+      "publishedAt": "2026-12-30T15:17:08Z"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
@@ -11,16 +21,6 @@
       "source": "Biztoc.com",
       "date": "Dec 30, 2026",
       "publishedAt": "2026-12-30T12:26:52Z"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "From AI agents that slipped past safeguards and machines tackling century-old mathematical puzzles to a $6.3 billion crypto heist and Apple's first foldable iPhone: 10 technology stories that made 2026 a year of extraordinary breakthroughs and uncomfortable questions",
-      "summary": "Technology in 2026 spotlighted AI security, math research, infrastructure demands and military-use disputes. NASA's Artemis II crew travelled farther from Earth, while SpaceX recovered both stages in a Starship test. Apple unveiled a folding iPhone; regulator…",
-      "url": "https://timesofindia.indiatimes.com/technology/aiq/from-ai-agents-that-slipped-past-safeguards-and-machines-tackling-century-old-mathematical-puzzles-to-a-6-3-billion-crypto-heist-and-apples-first-foldable-iphone-10-technology-stories-that-made-2026-a-year-of-extraordinary-breakthroughs-and-uncomfortable-questions/articleshow/137149660.cms",
-      "source": "The Times of India",
-      "date": "Dec 29, 2026",
-      "publishedAt": "2026-12-29T18:28:29Z"
     },
     {
       "venture": "tesla",
@@ -33,5 +33,5 @@
       "publishedAt": "2026-12-08T21:07:06Z"
     }
   ],
-  "generatedAt": "2026-12-31T12:30:50.054Z"
+  "generatedAt": "2027-01-01T12:30:50.507Z"
 }

@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2026-12-31T12:30:50.054Z",
-  "displayUpdated": "Dec 31, 2026, 12:30 PM UTC",
-  "totalArticles": 10,
+  "lastUpdated": "2027-01-01T12:30:50.507Z",
+  "displayUpdated": "Jan 1, 2027, 12:30 PM UTC",
+  "totalArticles": 11,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "SpaceX Stock Holds Near $154 as 4 Million More Children Get Free Shares and AI Now Outsells Its Rockets",
+      "summary": "SpaceX is giving two shares to millions of children with Trump Accounts as its AI business expands, Starlink generates strong profits and Starship achieves full recovery.",
+      "url": "https://www.ibtimes.com.au/spacex-free-stock-children-ai-revenue-starship-recovery-1882421",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-30T15:17:08Z",
+      "date": "Dec 30, 2026"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
