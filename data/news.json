@@ -1,8 +1,18 @@
 {
-  "lastUpdated": "2027-01-01T18:30:50.738Z",
-  "displayUpdated": "Jan 1, 2027, 6:30 PM UTC",
-  "totalArticles": 11,
+  "lastUpdated": "2027-01-02T18:30:50.783Z",
+  "displayUpdated": "Jan 2, 2027, 6:30 PM UTC",
+  "totalArticles": 12,
   "articles": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "10 Game-Changing Technologies to Anticipate in 2027: Fusion Power, Robotaxis, Gene Editing and Robot Surgeons",
+      "summary": "Fusion power, medical gene editing, solid-state batteries, robotaxis and other emerging technologies are due to face major tests, launches or demonstrations in 2027.",
+      "url": "https://www.ibtimes.com.au/technologies-facing-major-tests-2027-1882577",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2027-01-01T03:22:33Z",
+      "date": "Jan 1, 2027"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",

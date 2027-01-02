@@ -1,7 +1,17 @@
 {
-  "date": "2027-01-01",
-  "displayDate": "Friday, January 1, 2027",
+  "date": "2027-01-02",
+  "displayDate": "Saturday, January 2, 2027",
   "items": [
+    {
+      "venture": "spacex",
+      "label": "SpaceX",
+      "headline": "10 Game-Changing Technologies to Anticipate in 2027: Fusion Power, Robotaxis, Gene Editing and Robot Surgeons",
+      "summary": "Fusion power, medical gene editing, solid-state batteries, robotaxis and other emerging technologies are due to face major tests, launches or demonstrations in 2027.",
+      "url": "https://www.ibtimes.com.au/technologies-facing-major-tests-2027-1882577",
+      "source": "Ibtimes.com.au",
+      "date": "Jan 1, 2027",
+      "publishedAt": "2027-01-01T03:22:33Z"
+    },
     {
       "venture": "spacex",
       "label": "SpaceX",
@@ -11,16 +21,6 @@
       "source": "Ibtimes.com.au",
       "date": "Dec 30, 2026",
       "publishedAt": "2026-12-30T15:17:08Z"
-    },
-    {
-      "venture": "spacex",
-      "label": "SpaceX",
-      "headline": "Elon Musk Said Humans Would Be on Mars by 2026 — SpaceX Is Ending the Year With a Very Different Milestone -…",
-      "summary": "Musk’s 2026 Mars prediction fades as SpaceX pivots to the Moon and achieves its first full Starship recovery, catching both rocket stages.",
-      "url": "https://biztoc.com/x/1e212d8f5a21ff44",
-      "source": "Biztoc.com",
-      "date": "Dec 30, 2026",
-      "publishedAt": "2026-12-30T12:26:52Z"
     },
     {
       "venture": "tesla",
@@ -33,5 +33,5 @@
       "publishedAt": "2026-12-08T21:07:06Z"
     }
   ],
-  "generatedAt": "2027-01-01T18:30:50.738Z"
+  "generatedAt": "2027-01-02T18:30:50.783Z"
 }
